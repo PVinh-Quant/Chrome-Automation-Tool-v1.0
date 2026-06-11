@@ -256,10 +256,10 @@ python main.py
 * Nếu tài nguyên máy bị báo quá tải ("Tài nguyên hệ thống cao! Đang tạm dừng..."), hãy kiểm tra và giảm biến `so_luong_tien_trinh_song_song` xuống trong file cấu hình.
 
 ---
-👨‍💻 Tác giả & Liên hệ
+
+## 👨‍💻 Tác giả & Liên hệ
+
 Dự án được lên ý tưởng, phát triển và tối ưu hóa bởi:
 
-Dev: PVinh + AI
-
-Email Liên Hệ: ppvinh151@gmail.com#   C h r o m e - A u t o m a t i o n - T o o l - v 1 . 0  
- 
+* **Dev:** PVinh + AI
+* **Email liên hệ:** [ppvinh151@gmail.com](mailto:ppvinh151@gmail.com)
